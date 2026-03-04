@@ -1,4 +1,4 @@
-# 🧮 Advanced Python Calculator
+# 🧮 Advanced Python Calculator Challenge
 
 This project implements an advanced calculator using Object-Oriented Programming in Python.
 
